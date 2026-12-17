@@ -1,0 +1,32 @@
+[
+  {
+    "orderCode": "CFX-J7VSD-164",
+    "status": "Received — Preparing Fresh",
+    "createdAt": "2026-12-17T12:24:54.446Z",
+    "customerName": "shubham",
+    "phone": "8605613638",
+    "orderType": "Pickup",
+    "tableOrAddress": "",
+    "notes": "",
+    "items": [
+      {
+        "id": "momo-steamed-classic",
+        "name": "Classic Steamed Herb Momos",
+        "unitPrice": 160,
+        "quantity": 1,
+        "lineTotal": 160
+      },
+      {
+        "id": "offer-coffee-sandwich",
+        "name": "Coffee & Sandwich Combo",
+        "unitPrice": 360,
+        "quantity": 1,
+        "lineTotal": 360
+      }
+    ],
+    "subtotal": 520,
+    "taxes": 26,
+    "total": 546,
+    "currencySymbol": "₹"
+  }
+]
